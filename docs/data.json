@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:56:18+00:00",
+ "generated_at": "2026-12-25T17:56:47+00:00",
  "region": "Northern Michigan + Upper Peninsula",
  "source_note": "Michigan county tax-foreclosure auctions via tax-sale.info (Title Check, LLC). For research only \u2014 always verify with the county treasurer before bidding.",
  "stats": {
@@ -9001,9 +9001,9 @@
   "cheapest_waterfront": []
  },
  "last_run": {
-  "id": 433,
-  "started_at": "2026-12-24T17:54:05+00:00",
-  "finished_at": "2026-12-24T17:56:18+00:00",
+  "id": 438,
+  "started_at": "2026-12-25T17:54:36+00:00",
+  "finished_at": "2026-12-25T17:56:47+00:00",
   "catalogs_scanned": 90,
   "parcels_seen": 885,
   "new_count": 0,
